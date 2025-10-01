@@ -43,9 +43,8 @@ export default function PhotographyPage() {
                 <Image
                   src={photo.src || "/placeholder.svg"}
                   alt={photo.alt}
-                  width={0}
-                  height={0}
-                  sizes="100vw"
+                  width={500}
+                  height={600}
                   className="w-full h-auto rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer"
                 />
               </div>
