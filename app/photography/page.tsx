@@ -12,7 +12,7 @@ export default function PhotographyPage() {
     { src: "/image10.jpeg", alt: "TODO: Add alt text" },
     { src: "/tennis-player-mid-serve-action.jpg", alt: "Tennis serve action" },
     { src: "/team-celebration-after-victory.jpg", alt: "Team celebration" },
-    { src: "/image3.jpeg", alt: "TODO: Add alt text" },
+    { src: "/image3.jpeg", alt: "Wedding Photo " },
     { src: "/close-up-of-athlete-concentration.jpg", alt: "Athlete concentration" },
     { src: "/swimming-competition-underwater-shot.jpg", alt: "Swimming competition" },
     { src: "/rock-climbing-athlete-on-cliff.jpg", alt: "Rock climbing" },
